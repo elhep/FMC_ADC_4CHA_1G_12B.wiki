@@ -14,10 +14,10 @@ Specification:
 - max power consumption: 21.5W
 
 top view
-![](https://github.com/gkasprow/FMC_ADC_4CHA_1G_12B/blob/master/DOC/top.png)
+![](https://user-images.githubusercontent.com/23083203/73614297-010f2180-45fe-11ea-95d1-a2eddfb093f4.jpg)
 
 bottom view
-![](https://github.com/gkasprow/FMC_ADC_4CHA_1G_12B/blob/master/DOC/bot.png)
+![](https://user-images.githubusercontent.com/23083203/73614299-053b3f00-45fe-11ea-8776-622f847d2958.jpg)
 
 
 
